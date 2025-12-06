@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./invoice_qc:/app/invoice_qc
+    environment:
+      - PYTHONUNBUFFERED=1
+
